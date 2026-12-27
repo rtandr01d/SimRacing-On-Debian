@@ -7,7 +7,7 @@ Below are the basic steps I took to get my Simagic gear and various titles worki
 Linux Information:
 Debian 13
 KDE Plasma 6.3.6
-6.12.122+deb13-amd64
+7.3.8+deb13-amd64
 
 Hardware:
 AMD Ryzen 7 9700X
