@@ -27,6 +27,34 @@ The driver for Simagic is available here:
 
 https://github.com/JacKeTUs/simagic-ff
 
+* There are a few bugs in the driver right now. One causes a consistent crash for me with a null pointer dereference. If you feel adventurous enough, edit hid-simagic.c and update this function:
+
+```
+
+static int simagic_input_configured(struct hid_device *hdev,
+                                    struct hid_input *hidinput)
+{
+    struct input_dev *input = hidinput->input;
+
+    /*
+     * Some Simagic HID interfaces do not expose an X axis.
+     * Do not dereference absinfo unless it exists and ABS_X
+     * is actually supported.
+     */
+    if (!input || !input->absinfo ||
+        !test_bit(ABS_X, input->absbit)) {
+        hid_dbg(hdev, "No ABS_X axis, skipping axis configuration\n");
+        return 0;
+    }
+
+    input_set_abs_params(input, ABS_X,
+                         input->absinfo[ABS_X].minimum,
+                         input->absinfo[ABS_X].maximum, 0, 0);
+
+    return 0;
+}
+```
+
 * You can follow the instructions to install it with dkms, or allow SimRig to install the driver. However, your mileage may vary, as allowing SimRig to install the driver or using DKMS (as suggested in the github page) makes my Debian install crash and unable to boot. Compiling the module and using insmod on hid-simagic-ff.ko after boot is my only current solution.
 
 The driver for Fanatec is available here:
