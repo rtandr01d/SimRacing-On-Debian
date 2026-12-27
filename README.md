@@ -102,7 +102,7 @@ If you use triple screens like me, you will be wondering how to get triple scree
 
 * Next, start your game of choice. Once it has opened on a single screen, select "Detect Window Properties" and click on your game.
 
-* This should bring up a sub-window with several different options to choose from. For now, click "Window Class" that says "steam_12345 steam_12345".
+* This should bring up a sub-window with several different options to choose from. For now, click "Window Class" that says "steam_app_12345 steam_app_12345".
 
 * Next hit "Add Property" and select "Window Title". This should be auto-filled with the window title of the game you started. Be sure both Window class and Window Title are set to "Exact match".
 
