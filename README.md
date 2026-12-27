@@ -27,7 +27,13 @@ The driver for Simagic is available here:
 
 https://github.com/JacKeTUs/simagic-ff
 
-You can follow the instructions to install it with dkms, or allow SimRig to install the driver. However, your mileage may vary, as allowing SimRig to install the driver or using DKMS (as suggested in the github page) makes my Debian install crash and unable to boot. Compiling the module and using insmod on hid-fanatec-ff.ko after boot is my only current solution.
+* You can follow the instructions to install it with dkms, or allow SimRig to install the driver. However, your mileage may vary, as allowing SimRig to install the driver or using DKMS (as suggested in the github page) makes my Debian install crash and unable to boot. Compiling the module and using insmod on hid-simagic-ff.ko after boot is my only current solution.
+
+The driver for Fanatec is available here:
+
+https://github.com/gotzl/hid-fanatecff
+
+Moza drivers seem to have been merged into the mainline Linux kernel with uiniversal-pidff. You love to see it!
 
 ### Gear Setup
 
