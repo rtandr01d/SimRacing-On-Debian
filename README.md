@@ -78,13 +78,13 @@ If you use triple screens like me, you will be wondering how to get triple scree
 
 * Next hit "Add Property" and select "Window Title". This should be auto-filled with the window title of the game you started. Be sure both Window class and Window Title are set to "Exact match".
 
-* Do "Add Property" three more times, adding Position, Size and "No titlebar and frame".
+* Do "Add Property" three more times, adding Position, Size and "No title bar and frame".
 
 * Change all three of these new properties to "Force", keep Position at 0x0, then add your desired resolution in Size. 
 
 * Finally make sure the bottom right says "Instantly". If this is causing your game to crash on startup, add a delay.
 
-#### LMU Tripple Screens
+#### LMU Triple Screens
 
 You should be able to follow the same generic triple screen setup in LMU as you would in Windows, taking into account you can find your settings json file if you follow a video to set it up manually. Here is a good video for that:
 
@@ -100,7 +100,7 @@ You may wish to still use the KDE window rule to get your LMU on the correct mon
 
 ### Example Scaling Rules
 
-Here is what my Asseto Corsa Rally rules look like:
+Here is what my Assetto Corsa Rally rules look like:
 
 <img width="710" height="642" alt="Screenshot_20261227_114852" src="https://github.com/user-attachments/assets/4775ee68-f3fe-4891-ade0-22b88f0891c7" />
 
