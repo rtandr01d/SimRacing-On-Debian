@@ -84,6 +84,22 @@ If you use triple screens like me, you will be wondering how to get triple scree
 
 * Finally make sure the bottom right says "Instantly". If this is causing your game to crash on startup, add a delay.
 
+#### LMU Tripple Screens
+
+You should be able to follow the same generic triple screen setup in LMU as you would in Windows, taking into account you can find your settings json file if you follow a video to set it up manually. Here is a good video for that:
+
+https://www.youtube.com/watch?v=YX2ILQxrPr8
+
+For reference, here is my Config_DX11.ini:
+
+<img width="1106" height="538" alt="Screenshot_20261227_120112" src="https://github.com/user-attachments/assets/df5ccd53-4527-4d06-a5fb-7adbaf9f5cd6" />
+
+There is also a dynamic triple screen editor in the game. Start driving and hit Ctrl+Shift+=
+
+You may wish to still use the KDE window rule to get your LMU on the correct monitor and scaling.
+
+### Example Scaling Rules
+
 Here is what my Asseto Corsa Rally rules look like:
 
 <img width="710" height="642" alt="Screenshot_20261227_114852" src="https://github.com/user-attachments/assets/4775ee68-f3fe-4891-ade0-22b88f0891c7" />
