@@ -1,4 +1,4 @@
-# SimRacing-On-Debian
+# Sim Racing On Debian
 
 Below are the basic steps I took to get my Simagic gear and various titles working on Debian 13.
 
@@ -35,6 +35,7 @@ Setting up everything in the software is straight forward. Select "Add device", 
 
 If I set up all my gear (Alpha EVO wheel base, EVO rim, P-1000 pedals and DS-8X Shifter) individually through the software, I get a nice layout:
 
+<img width="1445" height="934" alt="Screenshot_20261227_113110" src="https://github.com/user-attachments/assets/3eb6ed9e-e13a-4418-9257-acb982506bb5" />
 
 
 When setting up my pedals, SimRig was unable to see any input when connected directly to the PC. But if I connect the pedals to the back of the base, I can map the pedals by clicking on my wheel base, scrolling to the bottom on clicking "Map pedals".
@@ -79,5 +80,7 @@ Finally make sure the bottom right says "Instantly". If this is causing your gam
 
 Here is what my Asseto Corsa Rally rules look like:
 
+<img width="710" height="642" alt="Screenshot_20261227_114852" src="https://github.com/user-attachments/assets/4775ee68-f3fe-4891-ade0-22b88f0891c7" />
 
 
+With any luck, this should be all you need to get your Sim Racing journey started on Debian. Be sure to use the latest graphics and hardware drivers where possible.
