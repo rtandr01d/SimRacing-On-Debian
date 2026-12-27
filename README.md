@@ -64,19 +64,19 @@ There used to be an LMU branch that fixed some UI issues, however these have bee
 
 If you use triple screens like me, you will be wondering how to get triple screen resolutions without Nvidia surround or Eyefinity. Luckily, KDE has a built-in answer for this.
 
-Open System Settings then scroll to Window Management. Select window Rules then Add New.
+* Open System Settings then scroll to Window Management. Select window Rules then Add New.
 
-Next, start your game of choice. Once it has opened on a single screen, select "Detect Window Properties" and click on your game.
+* Next, start your game of choice. Once it has opened on a single screen, select "Detect Window Properties" and click on your game.
 
-This should bring up a sub-window with several different options to choose from. For now, click "Window Class" that says "steam_12345 steam_12345".
+* This should bring up a sub-window with several different options to choose from. For now, click "Window Class" that says "steam_12345 steam_12345".
 
-Next hit "Add Property" and select "Window Title". This should be auto-filled with the window title of the game you started. Be sure both Window class and Window Title are set to "Exact match".
+* Next hit "Add Property" and select "Window Title". This should be auto-filled with the window title of the game you started. Be sure both Window class and Window Title are set to "Exact match".
 
-Do "Add Property" three more times, adding Position, Size and "No titlebar and frame".
+* Do "Add Property" three more times, adding Position, Size and "No titlebar and frame".
 
-Change all three of these new properties to "Force", keep Position at 0x0, then add your desired resolution in Size. 
+* Change all three of these new properties to "Force", keep Position at 0x0, then add your desired resolution in Size. 
 
-Finally make sure the bottom right says "Instantly". If this is causing your game to crash on startup, add a delay.
+* Finally make sure the bottom right says "Instantly". If this is causing your game to crash on startup, add a delay.
 
 Here is what my Asseto Corsa Rally rules look like:
 
